@@ -1,5 +1,0 @@
-2026-12-09 09:50:34.932 +05:30 [INF] Now listening on: http://localhost:5047
-2026-12-09 09:50:34.974 +05:30 [INF] Application started. Press Ctrl+C to shut down.
-2026-12-09 09:50:34.977 +05:30 [INF] Hosting environment: Development
-2026-12-09 09:50:34.978 +05:30 [INF] Content root path: D:\hcl code training\fullstack\modules_assignment\assignment\module9
-2026-12-09 09:50:36.734 +05:30 [INF] Application is shutting down...
